@@ -104,6 +104,8 @@ public class ClienteView {
 		} catch (IOException e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
+		}catch(NumberFormatException e) {
+			System.err.println("argumento invalido: " + e.getMessage());
 		}
 	}
 }
